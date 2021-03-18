@@ -73,7 +73,7 @@ $ openstack loadbalancer amphora failover <amphora-id>
 ## Known issues
 ### Stuck PENDING_*
 - The workaround for whatever OSP version is the resolution of [[1]](https://access.redhat.com/solutions/4251821)
-- This problem can be recurring if you create an L7 policy or a healthmonitor in another running active LB[[2]](https://bugzilla.redhat.com/show_bug.cgi?id=1927928), The workaround won’t be enough because delete the LB is not an option and just failover won’t work.
+- This problem can be recurring if you create an L7 policy or a healthmonitor in another running active LB [[2]](https://bugzilla.redhat.com/show_bug.cgi?id=1927928), The workaround won’t be enough because delete the LB is not an option and just failover won’t work.
 
 ### Immutable state
 - Usually is a side effect of a failure changed the state of a **resource/member** to ERROR.
@@ -83,8 +83,8 @@ networking_ovn.octavia.ovn_driver neutronclient.common.exceptions.NotFound:Subne
 
 OVSDB Error: {"details":"mutate operation not allowed when database server is in read only mode","error":"not allowed"}
 ```
-- Check the pacemaker[[3]](https://bugzilla.redhat.com/show_bug.cgi?id=1835717) [[4]](https://access.redhat.com/solutions/5858391) version
-- Check the command[[5]](https://github.com/drykxs/alonetavia/wiki/Octavia-Cheat-Sheet#5) customer was running
+- Check the pacemaker [[3]](https://bugzilla.redhat.com/show_bug.cgi?id=1835717) [[4]](https://access.redhat.com/solutions/5858391) version
+- Check the command [[5]](https://github.com/drykxs/alonetavia/wiki/Octavia-Cheat-Sheet#5) customer was running
 ```
 $ openstack subnet list | grep 172
 $ openstack loadbalancer create --vip-subnet-id <vip-subnet-id>  --vip-address <lb-gw>
