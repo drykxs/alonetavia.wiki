@@ -1,10 +1,29 @@
 # Octavia Cheat-Sheet
 
 ## Containers
-    • octavia-health-manager
-    • octavia_api
-    • octavia_housekeeping
-    • octavia_worker
+```
+  ContainerOctaviaApiImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-api:16.1
+  ContainerOctaviaConfigImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-api:16.1
+  ContainerOctaviaDriverAgentConfigImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-api:16.1
+  ContainerOctaviaDriverAgentImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-api:16.1
+  ContainerOctaviaHealthManagerImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-health-manager:16.1
+  ContainerOctaviaHousekeepingImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-housekeeping:16.1
+  ContainerOctaviaRsyslogImage: registry.redhat.io/rhosp-rhel8/openstack-rsyslog:16.1
+  ContainerOctaviaWorkerImage: registry.redhat.io/rhosp-rhel8/openstack-octavia-worker:16.1
+ 
+  ContainerOpenvswitchImage: registry.redhat.io/rhosp-rhel8/openstack-neutron-openvswitch-agent:16.1
+ 
+  ContainerOvnControllerConfigImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-controller:16.1
+  ContainerOvnControllerImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-controller:16.1
+  ContainerOvnDbsConfigImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-northd:16.1
+  ContainerOvnDbsImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-northd:16.1
+  ContainerOvnMetadataImage: registry.redhat.io/rhosp-rhel8/openstack-neutron-metadata-agent-ovn:16.1
+ 
+  ContainerOvnNbDbImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-nb-db-server:16.1
+  ContainerOvnNorthdImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-northd:16.1
+ 
+  ContainerOvnSbDbImage: registry.redhat.io/rhosp-rhel8/openstack-ovn-sb-db-server:16.1
+```
 
 ## Deployment
 ### Template
