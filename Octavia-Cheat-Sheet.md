@@ -44,9 +44,9 @@ $ openstack overcloud deploy --templates \
 ### sosreport
 Controller-0:
 ```
-sosreport --all-logs -e openvswitch -e openstack_octavia -e openstack_neutron -e docker
+OSP16.1/RHEL8: # sosreport --all-logs -e openvswitch -e openstack_octavia -e openstack_neutron -e podman
+OSP13/RHEL7:   # sosreport --all-logs -e openvswitch -e openstack_octavia -e openstack_neutron -e docker
 ```
- - For OSP13 use -e docker
 
 ### Logs
 ```
