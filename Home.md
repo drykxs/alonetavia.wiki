@@ -1,1 +1,1 @@
-Welcome to the alonetavia wiki!
+GOTO [Octavia Cheat-sheet](https://github.com/drykxs/alonetavia/wiki/Octavia-Cheat-Sheet)
