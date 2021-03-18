@@ -16,7 +16,6 @@ parameter_defaults:
 ```
 ### Command
 ```
-
 $ openstack overcloud deploy --templates \
 -e /home/stack/templates/containers-prepare-parameters.yaml -e [your-environment-files] \
 -e /usr/share/openstack-tripleo-heat-templates/environments/services/octavia.yaml
@@ -26,7 +25,6 @@ $ openstack overcloud deploy --templates \
 ### sosreport
 Controller-0:
 ```
-
 sosreport --all-logs -e openvswitch -e openstack_octavia -e openstack_neutron -e docker
 ```
  - For OSP13 use -e docker
