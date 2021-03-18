@@ -84,7 +84,7 @@ networking_ovn.octavia.ovn_driver neutronclient.common.exceptions.NotFound:Subne
 OVSDB Error: {"details":"mutate operation not allowed when database server is in read only mode","error":"not allowed"}
 ```
 - Check the pacemaker[[3]](https://bugzilla.redhat.com/show_bug.cgi?id=1835717) [[4]](https://access.redhat.com/solutions/5858391) version
-- Check the command[[5]](https://github.com/drykxs/alonetavia/wiki/Octavia-Cheat-Sheet/#5) customer was running
+- Check the command[[5]](https://github.com/drykxs/alonetavia/wiki/Octavia-Cheat-Sheet#5) customer was running
 ```
 $ openstack subnet list | grep 172
 $ openstack loadbalancer create --vip-subnet-id <vip-subnet-id>  --vip-address <lb-gw>
