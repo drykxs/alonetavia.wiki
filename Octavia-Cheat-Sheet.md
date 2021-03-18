@@ -94,6 +94,7 @@ $ openstack loadbalancer amphora failover <amphora-id>
 
 ### Immutable state
 - Usually is a side effect of a failure changed the state of a **resource/member** to ERROR.
+   Example: A blocked port of a healthmonitor in the firewall/switch
 - Go for OVN logs in /var/logs/containers/neutron 
 ```
 networking_ovn.octavia.ovn_driver neutronclient.common.exceptions.NotFound:Subnet 228d8cb2-eb8b-4588-9edc-a1510e21bd42 could not be found.
@@ -107,4 +108,4 @@ $ openstack subnet list | grep 172
 $ openstack loadbalancer create --vip-subnet-id <vip-subnet-id>  --vip-address <lb-gw>
 ```
 ###### [5]
-> lb-gw : 172.12.0.1" - Verify if the VIP address is the gateway IP of the subnet (172.12.0.0/24, for example), neutron will have reserved it unless the subnet was created by using '--gateway none'.  This is not the default, so that IP is in-use.
+> lb-gw : 172.12.0.1" - Verify if the VIP address is the gateway IP of the subnet (172.11.0.0/15, for example), neutron will have reserved it unless the subnet was created by using '--gateway none'.  This is not the default, so that IP is in-use.
